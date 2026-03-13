@@ -1,0 +1,100 @@
+/* Akira Expanded (Titles/Navigation) */
+@font-face {
+  font-family: 'Akira Expanded';
+  src: url('../src/assets/fonts/akira_expanded/Akira\ Expanded\ Demo.otf') format('woff2');
+  font-weight: bold;
+  font-display: swap;
+}
+
+/* Teko (Subtitles) */
+@font-face {
+  font-family: 'Teko';
+  src: url('../src/assets/fonts/Racing_Sans_One\,Teko/Racing_Sans_One/RacingSansOne-Regular.ttf') format('woff2'),
+       url('../src/assets/fonts/Racing_Sans_One\,Teko/Racing_Sans_One/RacingSansOne-Regular.ttf') format('truetype');
+  font-weight: 500;
+  font-display: swap;
+}
+
+/* Proxima Nova (Body Text) */
+@font-face {
+  font-family: 'Proxima Nova';
+  src: url('../src/assets/fonts/Proxima-Nova-Extra-Condensed/Demo_Fonts/Fontspring-DEMO-proximanova-blackit.otf') format('woff2'),
+       url('../src/assets/fonts/Proxima-Nova-Extra-Condensed/Demo_Fonts/Fontspring-DEMO-proximanova-regular.otf') format('truetype');
+  font-weight: normal;
+  font-display: swap;
+}
+
+
+:root{
+    --primary-orange: #f14b23;
+    --white: #ffffff;
+    --black: #222;
+    --black-secondary: rgba(0, 0, 0, 0.721);
+    --card-grey-1: rgba(169, 169, 169, 0.5);
+    --card-grey-2: rgba(228, 228, 228, 0.564);
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+    color: var(--black);
+}
+li{
+    list-style: none;
+}
+
+body{
+    overflow-x: hidden;
+    background-color: var(--primary-orange);
+}
+
+.top-left a,
+.top-left i{
+    font-family: 'Teko';
+    letter-spacing: 1.5px;
+    color: var(--white);
+    transition: all ease-in-out .4s;
+    -webkit-transition: all ease-in-out .4s;
+    -moz-transition: all ease-in-out .4s;
+    -ms-transition: all ease-in-out .4s;
+    -o-transition: all ease-in-out .4s;
+}
+.top-left a:hover{
+    color: var(--black);
+    border-bottom: 1px solid var(--black);
+}
+.top-left i{
+    color: var(--black);
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.top-center img{
+    width: 35px;
+    height: 35px;
+}
+.top-center p{
+    color: var(--white);
+    font-family: 'Teko';
+    font-size: 16px;
+}
+
+.top-right select{
+    outline: none;
+    background-color: var(--white);
+    color: var(--black);
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+.top-right select:hover{
+    cursor: pointer;
+}
