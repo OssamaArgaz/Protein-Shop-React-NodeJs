@@ -1,9 +1,11 @@
+import Header from "../../components/HeaderComponent/Header"
+import Main from "../../components/MainComponent/Main"
+
 function Home(){
     return(
         <>
-            <HeroSection>
-                
-            </HeroSection>
+            <Header></Header>
+            <Main></Main>
         </>
     )
 }
