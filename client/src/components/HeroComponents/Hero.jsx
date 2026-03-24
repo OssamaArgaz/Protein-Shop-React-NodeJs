@@ -1,10 +1,13 @@
+import style from './Hero.module.css'
+
 import Navbar from "../NavbarComponent/Navbar"
 import NavbarResponsive from "../NavbarResponsiveComponent/NavbarResponsive"
 import OffcanvasNavbar from "../OffcanvasNavbarComponent/OffcanvasNavbar"
+import ShoopingCarteOffcanvas from '../shoopingCarteComponent/ShoopingCarteOffcanvas'
 function HeroSection(){
     return(
         <>
-            <section className="section hero w-100">
+            <section className={`w-100 ${style.section} ${style.hero}`}>
                     {/* default navbar START */}
                         <Navbar></Navbar>
                     {/*  default navbar END  */}
@@ -20,20 +23,20 @@ function HeroSection(){
 
 
                     {/*  shooping carte offcanvas START  */}
-                
+                        <ShoopingCarteOffcanvas></ShoopingCarteOffcanvas>
                     {/* shooping carte offcanvas END */}
 
 
                     {/* HERO IMG START */}
-                <div className="hero-img mt-5 position-relative">
-                    <div className="lyr w-100 h-100 position-absolute"></div>
-                    <div className="hero-img-desc ps-sm-5 position-relative d-sm-block d-flex flex-column justify-content-center align-items-center">
+                <div className={`mt-5 position-relative ${style.heroImg}`}>
+                    <div className={`w-100 h-100 position-absolute ${style.lyr}`}></div>
+                    <div className={`ps-sm-5 position-relative d-sm-block d-flex flex-column justify-content-center align-items-center ${style.heroImgDesc}`}>
                         <h1>Your <span>Best Body</span> <br></br> Starts Here <br></br> One Scoop at a Time</h1>
                         <p>Get started with our beginner bundle !</p>
-                        <a className="btn hero-img-btn mt-lg-4 mt-2" href="shop.html">Shop Now</a>
+                        <a className={`btn mt-lg-4 mt-2 ${style.heroImgBtn}`} href="shop.html">Shop Now</a>
                     </div>
                 </div>
-                    {/* HERO IMG START */}
+                    {/* HERO IMG END */}
             </section>
         </>
     )

@@ -1,0 +1,188 @@
+.shoopingCarteOffcanvas{
+    width: 40% !important;
+}
+.shoopingCarteOffcanvas hr{
+    box-shadow: 1px 1px 1px var(--black-secondary);
+}
+.shoopingCarteOffcanvas .btnClose{
+    box-shadow: none;
+}
+.offcanvasTitle{
+    font-family: 'Akira Expanded';
+}
+.carteEmpty img{
+    width: 120px;
+    height: 120px;
+}
+.carteEmpty p{
+    font-family: 'Proxima Nova';
+}
+.carteEmpty button{
+    color: var(--white);
+    background-color: var(--primary-orange);
+    font-family: 'Akira Expanded';
+    font-size: 12px;
+    padding: 10px 35px;
+    border: 1.4px solid var(--white);
+    border-radius: 35px;
+    -webkit-border-radius: 35px;
+    -moz-border-radius: 35px;
+    -ms-border-radius: 35px;
+    -o-border-radius: 35px;
+    transition: all ease-in-out .4s;
+    -webkit-transition: all ease-in-out .4s;
+    -moz-transition: all ease-in-out .4s;
+    -ms-transition: all ease-in-out .4s;
+    -o-transition: all ease-in-out .4s;
+}
+.carteEmpty button:hover{
+    color: var(--primary-orange);
+    background-color: var(--white);
+    border: 1.4px solid var(--primary-orange);
+}
+.offcanvasFooter{
+    height: 35%;
+    box-shadow: 1px 1px 5px var(--black-secondary);
+}
+.offerteTitle{
+    font-family: 'teko';
+}
+.offerteTitle span{
+    color: var(--primary-orange);
+}
+.offerteRange{
+    width: 100%;
+    height: 10px;
+    background-color: var(--card-grey-1);
+    border-radius: 5px;
+}
+.offerteRangeActive{
+    width: 25%;
+    background-color: var(--primary-orange);
+}
+.point{
+    padding: 5px;
+    background-color: var(--black);
+    border-radius: 50%;
+}
+.cadeauPoint{
+    left: 25%;
+}
+.livraisonPoint{
+    left: 60%;
+}
+.shoopingCarteTooltipe{
+    top: -15px;
+    padding: 5px 8px;
+    background-color: var(--primary-orange);
+    border-radius: 50%;
+}
+.shoopingCarteTooltipe img{
+    width: 25px;
+    height: 25px;
+}
+.cadeauTooltipe{
+    z-index: 3;
+    left: 25%;
+}
+.livraisonTooltipe{
+    z-index: 2;
+    left: 25%;
+}
+.commandePrice h6{
+    font-size: 12px;
+    font-family: 'Akira Expanded';
+}
+.commandePrice p{
+    margin: 0;
+    font-family: 'teko';
+    color: var(--primary-orange);
+}
+.offcanvasFooter button{
+    width: 100%;
+    color: var(--white);
+    background-color: var(--primary-orange);
+    font-family: 'Akira Expanded';
+    font-size: 12px;
+    padding: 10px 35px;
+    border: 1.4px solid var(--white);
+    border-radius: 35px;
+    -webkit-border-radius: 35px;
+    -moz-border-radius: 35px;
+    -ms-border-radius: 35px;
+    -o-border-radius: 35px;
+    transition: all ease-in-out .4s;
+    -webkit-transition: all ease-in-out .4s;
+    -moz-transition: all ease-in-out .4s;
+    -ms-transition: all ease-in-out .4s;
+    -o-transition: all ease-in-out .4s;
+}
+.offcanvasFooter button:hover{
+    color: var(--primary-orange);
+    background-color: var(--white);
+    border: 1.4px solid var(--primary-orange);
+}
+
+.shoopingCarteOffcanvasFooter{
+    height: auto;
+}
+
+
+@media screen and (max-width: 992px) {
+
+    .shoopingCarteOffcanvas{
+        width: 80% !important;
+    }
+
+}
+
+
+@media screen and (max-width: 576px){
+
+    .shoopingCarteOffcanvas{
+        width: 100% !important;
+    }
+    .offcanvasTitle{
+        font-size: 14px;
+    }
+    .productTctiveTitle{
+        font-size: 14px;
+    }
+    .productActiveSubtitle{
+        font-size: 12px;
+    }
+    .productActivePrice{
+        font-size: 18px;
+    }
+    .productActivePrice s{
+        font-size: 12px;
+    }
+    .productActivePourcentage{
+        font-size: 14px;
+    }
+    .productActiveFlavour,
+    .productActiveMasse{
+        font-size: 14px;
+    }
+    .productActiveButton button{
+        font-size: 14px;
+    }
+    .shoopingCarteTooltipe{
+        top: -12px;
+        padding: 5px 8px;
+    }
+    .offerteTitle{
+        font-size: 14px;
+    }
+    .shoopingCarteTooltipe img{
+        width: 20px;
+        height: 20px;
+    }
+    .commandePrice h6{
+        font-size: 10px;
+    }
+    .offcanvasFooter button{
+        font-size: 10px;
+    }
+
+}

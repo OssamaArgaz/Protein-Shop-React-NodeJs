@@ -1,8 +1,10 @@
 import './App.css'
-import Header from './components/Header'
 import '../node_modules/bootstrap/dist/css/bootstrap.min.css'
+import '../node_modules/bootstrap/dist/js/bootstrap.min.js'
 import '../src/plugins/icofont/icofont.min.css'
-import Main from './components/Main'
+import Header from './components/HeaderComponent/Header'
+import Main from './components/MainComponent/Main'
+
 
 function App() {
 

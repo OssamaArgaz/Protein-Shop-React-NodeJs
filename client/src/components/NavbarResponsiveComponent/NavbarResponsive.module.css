@@ -1,0 +1,109 @@
+@media screen and (max-width: 992px) {
+    .heroLogo span,
+    .heroLogoResponsive span{
+        font-size: 32px;
+        font-weight: 700;
+    }
+    .heroNavbar{
+      white-space: nowrap;
+    }
+    .heroNavbar .cartMarket{
+        width: 30px;
+        height: 30px;
+    }
+    .navbarList li a{
+        font-family: 'Akira Expanded';
+        font-size: 14px;
+        font-weight: 700;
+        transition: all ease-in-out .2s;
+        -webkit-transition: all ease-in-out .2s;
+        -moz-transition: all ease-in-out .2s;
+        -ms-transition: all ease-in-out .2s;
+        -o-transition: all ease-in-out .2s;
+    }
+    .navbarList li a:hover{
+        border-bottom: 1px solid var(--primary-orange);
+        color: var(--primary-orange);
+    }
+    .favorisIcon span{
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--white);
+        background-color: var(--primary-orange);
+        padding: 0 5px;
+        top: -4px;
+        border-radius: 50px;
+        -webkit-border-radius: 50px;
+        -moz-border-radius: 50px;
+        -ms-border-radius: 50px;
+        -o-border-radius: 50px;
+    }
+    .heroNavbar .cartShopImg{
+        padding: 5px;
+        transition: all ease-in-out .5s;
+        -webkit-transition: all ease-in-out .5s;
+        -moz-transition: all ease-in-out .5s;
+        -ms-transition: all ease-in-out .5s;
+        -o-transition: all ease-in-out .5s;
+    }
+    .heroNavbar .cartShopImg img{
+        width: 25px;
+        height: 25px;
+    }
+    .heroNavbar .cartShopImg span{
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--white);
+        background-color: var(--primary-orange);
+        padding: 0 5px;
+        right: 0px;
+        top: 3px;
+        border-radius: 50px;
+        -webkit-border-radius: 50px;
+        -moz-border-radius: 50px;
+        -ms-border-radius: 50px;
+        -o-border-radius: 50px;
+        transition: all ease-in-out .5s;
+        -webkit-transition: all ease-in-out .5s;
+        -moz-transition: all ease-in-out .5s;
+        -ms-transition: all ease-in-out .5s;
+        -o-transition: all ease-in-out .5s;
+    }
+    .heroNavbar .cartShopImg:hover{
+        cursor: pointer;
+        background-color: var(--primary-orange);
+        border-radius: 50%;
+        -webkit-border-radius: 50%;
+        -moz-border-radius: 50%;
+        -ms-border-radius: 50%;
+        -o-border-radius: 50%;
+    }
+    .heroNavbar .cartShopImg:hover span{
+        color: var(--primary-orange);
+        background-color: var(--white);
+    }
+
+    .heroNavbarRight i{
+        font-size: 20px;
+        font-weight: 600;
+        transition: all ease-in-out .3s;
+        -webkit-transition: all ease-in-out .3s;
+        -moz-transition: all ease-in-out .3s;
+        -ms-transition: all ease-in-out .3s;
+        -o-transition: all ease-in-out .3s;
+    }
+    .heroNavbarRight i:hover{
+        cursor: pointer;
+        color: var(--primary-orange);
+    }
+    .heroNavbar .btn{
+        box-shadow: none;
+        outline: none;
+        border: none;
+    }
+    .btnClose:focus{
+        box-shadow: none;
+        outline: none;
+        border: none;
+    }
+}

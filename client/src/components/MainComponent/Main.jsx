@@ -1,4 +1,4 @@
-import HeroSection from "../HeroComponents/HeroSection"
+import HeroSection from "../HeroComponents/Hero"
 
 function Main(){
     return(
