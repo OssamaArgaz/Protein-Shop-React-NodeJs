@@ -3,7 +3,7 @@ import '../node_modules/bootstrap/dist/css/bootstrap.min.css'
 import '../node_modules/bootstrap/dist/js/bootstrap.min.js'
 import '../src/plugins/icofont/icofont.min.css'
 import Header from './components/HeaderComponent/Header'
-import Main from './components/MainComponent/Main'
+import Home from './pages/home/Home.jsx'
 
 
 function App() {
@@ -12,7 +12,7 @@ function App() {
     <>
       <Header></Header>
       
-      <Main></Main>
+      <Home></Home>
     </>
   )
 }

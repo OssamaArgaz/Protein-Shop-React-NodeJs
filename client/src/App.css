@@ -53,3 +53,23 @@ body{
     overflow-x: hidden;
     background-color: var(--primary-orange);
 }
+
+.section,
+section{
+    padding: 0 50px;
+}
+
+
+@media screen and (max-width: 992px){
+    .section,
+    section{
+        padding: 0 40px;
+    }
+}
+
+@media screen and (max-width: 576px){
+    .section,
+    section{
+        padding: 0 30px;
+    }
+}

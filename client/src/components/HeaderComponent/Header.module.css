@@ -86,11 +86,36 @@
     }
 }
 
-@media (max-width: 714px){
-    .top-left{
-        display: none;
+
+@media screen and (max-width: 576px){
+    .topCenter img{
+        width: 25px;
+        height: 25px;
     }
-    .top-right{
-        display: none;
+    .topCenter p{
+        color: var(--white);
+        font-family: 'Teko';
+        font-size: 12px;
+    }
+}
+
+@media screen and (max-width: 376px){
+    .topCenter img{
+        width: 23px;
+        height: 23px;
+    }
+    .topCenter p{
+        font-size: 12px;
+    }
+}
+
+
+@media screen and (max-width: 320px){
+    .topCenter img{
+        width: 20px;
+        height: 20px;
+    }
+    .topCenter p{
+        font-size: 10px;
     }
 }
